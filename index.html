@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Tech.Care Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo"><img src="./Images/TestLogo@2x.png" alt=""></div>
+    <nav class="nav-links">
+      <a href="#">Overview</a>
+      <a href="#" class="active">Patients</a>
+      <a href="#">Schedule</a>
+      <a href="#">Message</a>
+      <a href="#">Transactions</a>
+    </nav>
+    <div class="profile-nav">
+      <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Dr Profile">
+      <span>Dr. Jose Simmons<br><small>General Practitioner</small></span>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="left" id="patientsList">
+ <h2>Patients List</h2>
+    </div>
+
+    <div class="center" id="centerPanel">
+      <div class="bp-container">
+  <!-- Chart box -->
+  <div class="bp-chart-box">
+    <canvas id="bpChart"></canvas>
+  </div>
+
+  <!-- Values box -->
+  <div class="bp-values-box">
+    <div class="bp-value systolic">
+      <div class="circle pink"></div>
+      <div class="text">
+        <div class="label">Systolic</div>
+        <h6>normal</h6>
+        <div class="number" id="systolicVal">--</div>
+      </div>
+    </div>
+
+    <div class="bp-value diastolic">
+      <div class="circle blue"></div>
+      <div class="text">
+        <div class="label">Diastolic</div>
+        <h6>Below normal</h6>
+        <div class="number" id="diastolicVal">--</div>
+      </div>
+    </div>
+  </div>
+</div>
+      <div class="vitalsRow" id="vitalsRow"></div>
+      <div class="diagnosisList" id="diagnosisList"></div>
+    </div>
+
+    <div class="right" id="patientDetails"></div>
+  </div>
+
+  <script src="script.js"></script> 
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@1.4.0/dist/chartjs-plugin-annotation.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@1.4.0/dist/chartjs-plugin-annotation.min.js"></script>
+
+</body>
+
+</html>

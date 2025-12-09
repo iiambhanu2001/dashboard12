@@ -1,0 +1,329 @@
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background: #F6F7F8;
+
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 0.8rem 1.5rem;
+  border-bottom: 1px solid #ddd;
+}
+.logo {
+  font-weight: bold;
+  color: #2d9cdb;
+  font-size: 20px;
+}
+.nav-links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #555;
+}
+.nav-links a.active {
+  color: #000000;
+  font-weight: bold;
+  background: #01F0D0;
+  padding: 10px;
+  border-radius: 10px;
+}
+.profile-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.profile-nav img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+/* **RIGHT((((((())))))) */
+
+.patient {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  cursor: pointer;
+  padding: 5px 10px;
+  border-radius: 5px;
+  background: transparent url('img/Layer 8.png') 0% 0% no-repeat padding-box;
+  opacity: 1;
+}
+
+
+/* Box styling */
+.patientBox, .labBox {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Profile pic */
+.patientBox img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin: 0 auto 10px;
+  display: block;
+}
+
+/* Details layout */
+.detailItem {
+  margin: 10px 0;
+  font-size: 14px;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.detailItem i {
+  font-size: 18px;
+  color: #007B7F; /* teal-blue */
+}
+
+.detailLabel {
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.detailValue {
+  font-size: 13px;
+  color: #444;
+  margin-left: 28px; /* align under label */
+}
+
+/* Button */
+.infoBtn {
+  margin-top: 15px;
+  padding: 10px 15px;
+  background: linear-gradient(135deg, #00c6a7, #1e90ff);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.infoBtn:hover {
+  opacity: 0.9;
+}
+
+/* Lab results */
+.labBox table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.labBox th, .labBox td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+.labBox th {
+  background: #f5f5f5;
+}
+.labBox h3{
+  text-align: left;
+}
+.downloadIcon {
+  cursor: pointer;
+  color: #007B7F;
+}
+
+
+/* Layout */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background: #ffffff;
+  color: white;
+  padding: 10px 20px;
+}
+nav h1 {
+  margin: 0;
+}
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+.left,
+.center,
+.right {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  max-height: 800px !important;
+}
+.left {
+  flex: 1 1 20%;
+  min-width: 200px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+.center {
+  flex: 2 1 50%;
+  min-width: 300px;
+}
+.right {
+  flex: 1 1 25%;
+  min-width: 200px;
+}
+.patient {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  cursor: pointer;
+  padding: 5px;
+  border-radius: 5px;
+}
+.patient img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+.patient:hover,
+.patient.active {
+  background: #f0f0f0;
+}
+.right img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.vitalsRow {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+  justify-content: space-around;
+}
+.vitalItem {
+top: 533px;
+left: 437px;
+width: 228px;
+height: 242px;
+padding: 12px;
+/* UI Properties */
+background: #E0F3FA 0% 0% no-repeat padding-box;
+border-radius: 12px;
+opacity: 1;
+
+}
+
+.diagnosisList {
+  margin-top: 20px;
+}
+.diagnosisItem {
+  padding: 10px;
+  background: #e8f4ff;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+.bp-container {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  background:  #F4F0FE 0% 0% no-repeat padding-box;
+}
+
+.bp-chart-box {
+  flex: 3; /* Graph takes more space */
+}
+
+.bp-values-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  margin: 20px 0px;
+}
+
+.bp-value {
+  display: flex;
+  align-items: center;
+  /* background: #fff; */
+  border-radius: 12px;
+  padding: 10px 15px;
+  /* box-shadow: 0 2px 6px rgba(0,0,0,0.1); */
+}
+
+.circle {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.pink {
+  background-color: #e11d48; /* systolic */
+}
+
+.blue {
+  background-color: #3b82f6; /* diastolic */
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-size: 14px;
+  color: #555;
+}
+
+.number {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.diagnosisBox {
+  margin-top: 20px;
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.diagTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.diagTable th, 
+.diagTable td {
+  border-bottom: 1px solid #ddd;
+  padding: 10px 12px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.diagTable th {
+  background: #f3f4f6;
+  font-weight: 600;
+}
+
+.diagTable tr:hover {
+  background: #f9fafb;
+}
+.labItem {
+    display: flex;
+    justify-content: space-between;
+}
